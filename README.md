@@ -4,7 +4,11 @@ An AI agent skill that works through a business idea with you, Socratically. It 
 
 Ideas are rated on nine dimensions (Problem, Demand, Edge, Wedge, Money, Reach, Moat, Build, Founder) by the strength of the evidence behind them, not by how good they sound. Lenses from Paul Graham, Rob Fitzpatrick (The Mom Test), Peter Thiel, Alberto Savoia, Eric Ries and others are built in, with sources in [`SOURCES.md`](skills/socratic-founder/SOURCES.md).
 
-**See it in action:** a fictional idea, a text-message waitlist for dental practices, [killed in one session](examples/session-excerpt.md) on sourced evidence. Here's the resulting [idea file](examples/ideas/chair-filler.md) and [summary table](examples/README.md).
+**See it in action:** [three fictional ideas](examples/README.md), one for each main verdict, each with a session excerpt and the full idea file:
+
+- **Kill:** [a text-message waitlist for dental cancellations](examples/ideas/chair-filler.md). The feature already exists, and the problem is smaller than assumed.
+- **Test:** [AI-assisted insurance-denial appeals for independent practices](examples/ideas/second-look.md). Contrarian belief checked against data, a legal pushback, and pass marks set in advance.
+- **Park:** [fixed-price heat pump replacement](examples/ideas/furnace-swap.md). A "who tried this before" pushback and dated triggers to revisit.
 
 It follows the open [Agent Skills](https://agentskills.io) format (a folder with a `SKILL.md`), so it isn't tied to one tool.
 
@@ -24,7 +28,7 @@ Some tools use their own folder instead; check your tool's docs for where it loo
 
 ## Use
 
-1. Create a folder for your ideas. A private git repo is recommended, since your ideas stay in it.
+1. Create a folder for your ideas. A private git repo is recommended, since your ideas stay in it. Don't copy `examples/` into it; if you cloned this repo to use as your ideas folder, delete `examples/` first.
 2. Start your agent there and say "I have an idea", or invoke the skill by name (`socratic-founder`).
 3. Answer one question at a time. You can say at any point:
 

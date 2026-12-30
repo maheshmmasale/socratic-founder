@@ -1,6 +1,6 @@
 # Session excerpt: Chair Filler
 
-> **Fictional example**, shortened. It shows how the skill talks: one question at a time, a reaction to every answer, pushback backed by sources, and a written verdict. Full result: [`ideas/chair-filler.md`](ideas/chair-filler.md).
+> **Fictional example**, shortened. It shows how the skill talks: one question at a time, a reaction to every answer, pushback backed by sources, and a written verdict. Full result: [`ideas/chair-filler.md`](../ideas/chair-filler.md).
 
 ---
 
