@@ -4,6 +4,8 @@ An AI agent skill that works through a business idea with you, Socratically. It 
 
 Ideas are rated on nine dimensions (Problem, Demand, Edge, Wedge, Money, Reach, Moat, Build, Founder) by the strength of the evidence behind them, not by how good they sound. Lenses from Paul Graham, Rob Fitzpatrick (The Mom Test), Peter Thiel, Alberto Savoia, Eric Ries and others are built in, with sources in [`SOURCES.md`](skills/socratic-founder/SOURCES.md).
 
+**See it in action:** a fictional idea, a text-message waitlist for dental practices, [killed in one session](examples/session-excerpt.md) on sourced evidence. Here's the resulting [idea file](examples/ideas/chair-filler.md) and [summary table](examples/README.md).
+
 It follows the open [Agent Skills](https://agentskills.io) format (a folder with a `SKILL.md`), so it isn't tied to one tool.
 
 ## Install
